@@ -4,4 +4,3 @@ export default defineConfig({
   plugins: [react()],
   base: '/shred9wk/'
 })
-
